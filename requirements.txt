@@ -1,6 +1,10 @@
-streamlit
-youtube-transcript-api
-langchain-ollama
-langchain-chroma
 langchain
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-chroma
 langchain-text-splitters
+sentence-transformers
+chromadb
+youtube-transcript-api
+streamlit
